@@ -42,7 +42,7 @@ training:
 
 <img src="https://streak-stats.demolab.com?user=afrafdhma&theme=radical&hide_border=true" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=afrafdhma&theme=redical&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=afrafdhma&theme=redical&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 </div>
 
