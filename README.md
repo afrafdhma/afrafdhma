@@ -51,8 +51,8 @@ training:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afrafdhma/afrafdhma/output/pacman-contribution-graph-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/afrafdhma/afrafdhma/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afrafdhma/afrafdhma/pacman-output/pacman-contribution-graph-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/afrafdhma/afrafdhma/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
 </picture>
 
 ## 🤝 Join My Party
